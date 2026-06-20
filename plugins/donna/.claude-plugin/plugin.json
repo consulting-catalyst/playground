@@ -1,0 +1,13 @@
+{
+  "name": "donna",
+  "displayName": "Donna",
+  "description": "Donna 시리즈 — '말하지 않아도 알아서 해주는' 업무 어시스턴트. 반복되는 잡일을 대신 처리한다. 공개 수록: donna-mdtopdf(마크다운 묶음을 GitHub 스타일 PDF로 굽고 zip). (BCG 내부 전용 스킬들은 비공개로 별도 관리.)",
+  "author": {
+    "name": "Taehyun Kim & Seokyu Hong"
+  },
+  "homepage": "https://github.com/consulting-catalyst/playground/tree/main/plugins/donna",
+  "repository": "https://github.com/consulting-catalyst/playground",
+  "license": "MIT",
+  "keywords": ["donna", "automation", "markdown", "pdf", "mdtopdf", "docs"],
+  "skills": "./skills/"
+}

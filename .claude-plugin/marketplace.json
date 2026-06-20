@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "catalyst-playground",
+  "description": "Consulting Catalyst — a Saturday playground of Claude skills & plugins by Taehyun Kim & Seokyu Hong (BCG Seoul).",
+  "owner": {
+    "name": "Consulting Catalyst"
+  },
+  "plugins": [
+    {
+      "name": "donna",
+      "source": "./plugins/donna",
+      "description": "Donna 시리즈 — '말하지 않아도 알아서 해주는' 업무 어시스턴트. 공개 수록: donna-mdtopdf(마크다운 묶음을 GitHub 스타일 PDF로 굽고 zip). (BCG 내부 전용 스킬들은 비공개로 별도 관리.)",
+      "category": "automation",
+      "keywords": ["donna", "automation", "markdown", "pdf", "mdtopdf", "docs"]
+    }
+  ]
+}
